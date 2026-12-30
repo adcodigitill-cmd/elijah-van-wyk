@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adcodigitill-cmd.github.io/elijah-van-wyk/sitemap.xml
